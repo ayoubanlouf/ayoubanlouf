@@ -55,8 +55,8 @@
 <br/>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ayoubanlouf&show_icons=true&bg_color=161B22&title_color=FFFFFF&text_color=C9D1D9&icon_color=8B949E&ring_color=FFFFFF&hide_border=true&border_radius=15" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayoubanlouf&layout=compact&bg_color=161B22&title_color=FFFFFF&text_color=C9D1D9&hide_border=true&border_radius=15" height="165" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ayoubanlouf&show_icons=true&bg_color=161B22&title_color=FFFFFF&text_color=C9D1D9&icon_color=8B949E&ring_color=FFFFFF&hide_border=true&border_radius=15" height="165" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ayoubanlouf&layout=compact&bg_color=161B22&title_color=FFFFFF&text_color=C9D1D9&hide_border=true&border_radius=15" height="165" alt="Top Languages" />
 </p>
 
 </div>

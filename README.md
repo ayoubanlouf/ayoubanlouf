@@ -43,7 +43,7 @@
 <p>&nbsp;</p>
 
 <p>
-  <img src="/wallpaper.png" alt="Banner" width="835" />
+  <img src="/wallpaper.jpg" alt="Banner" width="835" />
 </p>
 
 <br/><br/>

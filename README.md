@@ -36,7 +36,7 @@
 
 <p>
   <a href="https://github.com/ayoubanlouf">
-    <img src="https://skillicons.dev/icons?i=py,java,c,php,lua,js,ts,html,css,tailwind,fastapi,flask,spring,nextjs,react,docker,kubernetes,terraform,ansible,jenkins,githubactions,azure,linux,bash,powershell,postgres,prometheus,grafana,git,postman&perline=10" alt="Tech Stack"/>
+    <img src="https://skillicons.dev/icons?i=py,rust,java,c,php,lua,kotlin,js,ts,bash,html,css,tailwind,react,nextjs,vite,tauri,fastapi,flask,spring,docker,kubernetes,terraform,ansible,jenkins,githubactions,aws,azure,vercel,linux,postgres,mongodb,sqlite,prometheus,grafana,git,powershell,vitest,postman,latex&perline=10" alt="Tech Stack"/>
   </a>
 </p>
 
